@@ -1,0 +1,18 @@
+{
+  "name": "cooper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Context-aware AI bug-fixing platform",
+  "author": "Joel Roy <joeljoeroy@gmail.com>",
+  "license": "SEE LICENSE IN LICENSE",
+  "packageManager": "yarn@1.22.22",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "yarn workspaces run dev --parallel",
+    "build": "yarn workspaces run build",
+    "lint": "yarn workspaces run lint",
+    "format": "yarn workspaces run format"
+  }
+}

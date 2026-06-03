@@ -1,0 +1,71 @@
+Cooper Source Available License
+================================
+
+Copyright (c) 2026 Joel Roy. All rights reserved.
+
+This software and its source code are made available for viewing and
+evaluation purposes only. No license is granted — express or implied —
+to use, copy, modify, merge, publish, distribute, sublicense, or sell
+this software or any portion of it without explicit written permission
+from the copyright holder.
+
+---
+
+## Permissions
+
+You MAY:
+
+  (a) view and read the source code for evaluation or audit purposes;
+  (b) fork or clone the repository solely for private review.
+
+## Restrictions
+
+You MAY NOT, without a valid commercial license agreement:
+
+  (a) use Cooper or any part of it in any application, product, or
+      internal system, whether personal, commercial, or otherwise;
+  (b) modify, adapt, or create derivative works based on Cooper;
+  (c) distribute, sublicense, sell, or otherwise transfer Cooper or
+      any portion of it to any third party;
+  (d) deploy Cooper in any environment — local, staging, or production;
+  (e) use Cooper to build a competing product or service;
+  (f) remove or alter any copyright notices, labels, or marks.
+
+---
+
+## Commercial License
+
+To use Cooper in your organization or product, a commercial license
+is required. A commercial license grants you a non-exclusive,
+non-transferable right to:
+
+  (a) install and use Cooper within your internal systems;
+  (b) modify Cooper for your own internal use;
+  (c) integrate Cooper into your applications, provided Cooper is not
+      distributed as a standalone tool or library.
+
+To obtain a commercial license, contact: joeljoeroy@gmail.com
+
+---
+
+## No Warranty
+
+COOPER IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. THE COPYRIGHT
+HOLDER DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER
+BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE
+USE OF OR INABILITY TO USE COOPER.
+
+---
+
+## Summary
+
+| Scenario                                          | Allowed?                  |
+|---------------------------------------------------|---------------------------|
+| Viewing / auditing the source code                | Yes                       |
+| Using Cooper internally at your company           | Commercial license needed |
+| Deploying Cooper in any environment               | Commercial license needed |
+| Modifying Cooper for internal use                 | Commercial license needed |
+| Distributing or reselling Cooper                  | Not permitted             |
+| Building a competing product using Cooper         | Not permitted             |
